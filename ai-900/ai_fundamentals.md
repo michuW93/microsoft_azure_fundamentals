@@ -1,10 +1,10 @@
 Prompt is the input or series of instructions used to produce desired output.<br>
 Building blocks of a well-structured prompt inculde instructions, context, input data and output indicators.<br>
 
-It's important to add role play into prompt e.g act as CEO of small business company
+It's important to add <b>role play</b> into prompt e.g act as CEO of small business company
 <img width="1545" height="671" alt="role_play" src="https://github.com/user-attachments/assets/10795edf-d244-4342-929a-d5f87a11b15d" />
 
-The iterative refinement cycle in AI is a structured feedback loop where you test an initial prompt, evaluate the AI's output, adjust your instructions to fix gaps, and repeat until the result meets your goal. 
+The <b>iterative refinement cycle</b> in AI is a structured feedback loop where you test an initial prompt, evaluate the AI's output, adjust your instructions to fix gaps, and repeat until the result meets your goal. 
 Because AI models rarely produce an ideal answer on the first try, this cycle turns a rough starting prompt into a reliable, high-precision output.
 
 There are tools to optimize prompt: spellbook, dusk, prompt lab, promptPerfect
