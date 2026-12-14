@@ -102,6 +102,12 @@ Example:
 
 1. Compare Response 1 vs Response 2, noting which is clearer, more comprehensive, and more engaging.
 
-2. Repeat for Response 1 vs Response 3, Response 1 vs Response 4, and so on for all pairs.
 
-3. Summarize which responses perform best overall based on these pairwise assessments.
+## image prompt is just a text to generate image
+example: a man running through a park, pastel colors with high contrast
+
+Quality boosters: high resolution, hyper detailed, sharp focus
+
+3. Repeat for Response 1 vs Response 3, Response 1 vs Response 4, and so on for all pairs.
+
+4. Summarize which responses perform best overall based on these pairwise assessments.
