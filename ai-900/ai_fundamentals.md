@@ -224,3 +224,5 @@ The spec defines what to build; the plan defines how to build it.
 
 What is the primary purpose of the tasks.md file in GitHub Spec Kit?
 To convert high-level architectural decisions into specific, actionable work items.
+
+Rules for GithubCopilot are in copilot-instructions.md
