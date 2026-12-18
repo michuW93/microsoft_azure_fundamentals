@@ -225,4 +225,5 @@ The spec defines what to build; the plan defines how to build it.
 What is the primary purpose of the tasks.md file in GitHub Spec Kit?
 To convert high-level architectural decisions into specific, actionable work items.
 
-Rules for GithubCopilot are in copilot-instructions.md
+Rules for GithubCopilot are in copilot-instructions.md. It must be in .github folder which is in the root.
+If you ask github copilot: what coding standards should i follow in this project it will write what is in copilot-instructions.md
